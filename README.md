@@ -59,8 +59,3 @@ O diagrama abaixo resume o modelo. Ele está disponível em alta resolução no 
 
 ---
 
-## 📝 Observações
-
-- O modelo segue o padrão do desafio de projeto no GitHub [valladaofabricio/ordem_de_servico](https://github.com/valladaofabricio/ordem_de_servico).  
-- A nomenclatura foi mantida em português para facilitar a leitura.  
-- Este modelo conceitual pode servir de base para derivar o **modelo lógico** (DDL em SQL).  
